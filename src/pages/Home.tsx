@@ -38,7 +38,8 @@ export default function Home() {
                 <img 
                   src="https://i.ibb.co/V0txVYKP/Chat-GPT-Image-29-de-jun-de-2026-09-08-01.png"
                   alt="Rossin Vendas"
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 cursor-pointer"
+                  onClick={(e) => e.currentTarget.classList.toggle('grayscale')}
                 />
               </div>
             </div>
@@ -174,7 +175,8 @@ export default function Home() {
                 <img 
                   src="https://i.ibb.co/QFrQTDtV/Foto-individual-0002.jpg" 
                   alt="Renan Rossin" 
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 cursor-pointer"
+                  onClick={(e) => e.currentTarget.classList.toggle('grayscale')}
                 />
               </div>
             </div>
@@ -212,7 +214,8 @@ export default function Home() {
               <img 
                 src="https://i.ibb.co/nMnzV0rZ/Treinamento-IMG-01.jpg" 
                 alt="Equipe Rossin" 
-                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer"
+                onClick={(e) => e.currentTarget.classList.toggle('grayscale')}
               />
             </div>
           </FadeIn>

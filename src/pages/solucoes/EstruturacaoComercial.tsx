@@ -157,7 +157,8 @@ export default function EstruturacaoComercial() {
                 <img 
                   src="https://i.ibb.co/nMnzV0rZ/Treinamento-IMG-01.jpg" 
                   alt="Rossin Vendas Strategy" 
-                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
+                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 cursor-pointer"
+                  onClick={(e) => e.currentTarget.classList.toggle('grayscale')}
                   referrerPolicy="no-referrer"
                 />
               </div>
@@ -290,7 +291,8 @@ export default function EstruturacaoComercial() {
                 <img 
                   src="https://i.ibb.co/C5zwfWsz/assessement-comercial.jpg" 
                   alt="Assessment Comercial" 
-                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
+                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 cursor-pointer"
+                  onClick={(e) => e.currentTarget.classList.toggle('grayscale')}
                   referrerPolicy="no-referrer"
                 />
               </div>
@@ -384,7 +386,8 @@ export default function EstruturacaoComercial() {
               <img 
                 src="https://i.ibb.co/wZXmx1Bn/Map-RP-IMG-03.png" 
                 alt="Ribeirão Preto Region" 
-                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000"
+                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 cursor-pointer"
+                onClick={(e) => e.currentTarget.classList.toggle('grayscale')}
                 referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-brand-black/90 via-brand-black/20 to-transparent flex items-end p-6 md:p-12">

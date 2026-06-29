@@ -24,7 +24,7 @@ export function ParceirosSection() {
           "https://i.ibb.co/XrSqKnPM/Logo-Cliente-Hovam.jpg",
           "https://i.ibb.co/N6HhGpLn/Logo-Cliente-Monoex.png"
         ].map((src, i) => (
-          <div key={i} className="flex items-center justify-center p-6 bg-white/5 rounded-2xl md:rounded-[2rem] border border-white/10 hover:bg-white/10 transition-colors opacity-70 hover:opacity-100 grayscale hover:grayscale-0 duration-300">
+          <div key={i} className="flex items-center justify-center p-6 bg-white/5 rounded-2xl md:rounded-[2rem] border border-white/10 hover:bg-white/10 transition-colors opacity-70 hover:opacity-100 grayscale hover:grayscale-0 duration-300 cursor-pointer" onClick={(e) => { e.currentTarget.classList.toggle('grayscale'); e.currentTarget.classList.toggle('opacity-70'); }}>
             <img 
               src={src} 
               alt={`Logo Cliente ${i + 1}`} 

@@ -38,7 +38,8 @@ export default function Treinamentos() {
                 <img 
                   src="https://i.ibb.co/nMnzV0rZ/Treinamento-IMG-01.jpg" 
                   alt="Treinamento Rossin" 
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 cursor-pointer"
+                  onClick={(e) => e.currentTarget.classList.toggle('grayscale')}
                 />
               </div>
             </div>

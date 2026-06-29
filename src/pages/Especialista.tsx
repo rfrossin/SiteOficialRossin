@@ -50,7 +50,8 @@ export default function Especialista() {
                 <img 
                   src="https://i.ibb.co/QFrQTDtV/Foto-individual-0002.jpg" 
                   alt="Renan Rossin" 
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 cursor-pointer"
+                  onClick={(e) => e.currentTarget.classList.toggle('grayscale')}
                 />
                 <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-brand-black via-brand-black/80 to-transparent">
                   <p className="text-white font-bold text-lg md:text-xl">
@@ -168,7 +169,7 @@ export default function Especialista() {
           </blockquote>
           <div className="flex items-center justify-center gap-5">
             <div className="w-[90px] h-[90px] md:w-24 md:h-24 rounded-full border-2 border-white/20 overflow-hidden bg-brand-magenta/10 shrink-0">
-               <img src="https://i.ibb.co/ynVRKxLx/Renan.png" alt="Renan Rossin" className="w-full h-full object-cover grayscale" />
+               <img src="https://i.ibb.co/ynVRKxLx/Renan.png" alt="Renan Rossin" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer" onClick={(e) => e.currentTarget.classList.toggle('grayscale')} />
             </div>
             <div className="text-left">
               <div className="font-black text-white text-xl">Renan Rossin</div>
