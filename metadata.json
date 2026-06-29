@@ -1,0 +1,8 @@
+{
+  "name": "Site MATRIZ: Rossin Vendas",
+  "description": "Empresa de Estruturação e Desenvolvimento Comercial B2B. Aceleramos as vendas através de treinamentos, processos, CRM e gerência sob medida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
