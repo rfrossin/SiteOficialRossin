@@ -10,6 +10,7 @@ import { WHATSAPP_BASE_URL } from './ui';
 export function Layout() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isSolutionsOpen, setIsSolutionsOpen] = useState(false);
+  const [isRToolsOpen, setIsRToolsOpen] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
@@ -29,6 +30,10 @@ export function Layout() {
       ]
     },
     { name: 'Gerente Comercial ON DEMAND', path: '/solucoes/gerente-on-demand' },
+  ];
+
+  const rtools = [
+    { name: 'GMC - Gestão de Metas e Comissões', path: '/rtools/gmc' }
   ];
 
   return (
@@ -93,6 +98,36 @@ export function Layout() {
               </AnimatePresence>
             </div>
 
+            <div className="relative group" onMouseEnter={() => setIsRToolsOpen(true)} onMouseLeave={() => setIsRToolsOpen(false)}>
+              <button className="flex items-center gap-1 font-bold hover:text-brand-magenta transition-colors">
+                R.Tools <ChevronDown className="w-4 h-4" />
+              </button>
+              
+              <AnimatePresence>
+                {isRToolsOpen && (
+                  <motion.div 
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 10 }}
+                    className="absolute top-full left-0 pt-4"
+                  >
+                    <div className="bg-white border border-gray-100 shadow-xl rounded-2xl py-2 w-72">
+                      {rtools.map((s, i) => (
+                        <div key={i}>
+                          <Link 
+                            to={s.path}
+                            className="block px-4 py-2 hover:bg-brand-magenta/5 hover:text-brand-magenta font-medium transition-colors"
+                          >
+                            {s.name}
+                          </Link>
+                        </div>
+                      ))}
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
             <a 
               href={`${WHATSAPP_BASE_URL}?text=${encodeURIComponent("Olá! Gostaria de falar com o Rossin.")}`}
               target="_blank"
@@ -149,6 +184,21 @@ export function Layout() {
                           ))}
                         </div>
                       )}
+                    </div>
+                  ))}
+                </div>
+
+                <div className="font-bold text-lg text-gray-400 mt-4">R.Tools:</div>
+                <div className="flex flex-col gap-2 pl-4 border-l-2 border-brand-magenta/20">
+                  {rtools.map((s, i) => (
+                    <div key={i} className="flex flex-col gap-2">
+                      <Link 
+                        to={s.path}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="font-medium text-brand-black"
+                      >
+                        {s.name}
+                      </Link>
                     </div>
                   ))}
                 </div>

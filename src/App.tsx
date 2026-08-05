@@ -10,6 +10,7 @@ import Eficiencia from './pages/solucoes/esteiras/Eficiencia';
 import Prospeccao from './pages/solucoes/esteiras/Prospeccao';
 import GestaoCarteira from './pages/solucoes/esteiras/GestaoCarteira';
 import GerenteComercial from './pages/solucoes/GerenteComercial';
+import GMC from './pages/rtools/GMC';
 
 export default function App() {
   return (
@@ -26,6 +27,9 @@ export default function App() {
             <Route path="esteiras/prospeccao" element={<Prospeccao />} />
             <Route path="esteiras/gestao-carteira" element={<GestaoCarteira />} />
             <Route path="gerente-on-demand" element={<GerenteComercial />} />
+          </Route>
+          <Route path="rtools">
+            <Route path="gmc" element={<GMC />} />
           </Route>
         </Route>
       </Routes>
