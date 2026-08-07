@@ -14,8 +14,8 @@ export default function Home() {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <FadeIn>
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-[0.9] tracking-tighter mb-6 md:mb-10 text-brand-black">
-              Crescimento e Domínio para <br />
-              <span className="text-brand-magenta text-5xl sm:text-6xl md:text-7xl lg:text-8xl block mt-2">Vendas B2B</span>
+              Evolua e Venda <br />
+              <span className="text-brand-magenta text-5xl sm:text-6xl md:text-7xl lg:text-8xl block mt-2">MELHOR</span>
             </h1>
             <p className="text-xl sm:text-2xl md:text-3xl text-gray-700 mb-8 md:mb-12 leading-tight font-medium max-w-xl">
               Nós transformamos áreas comerciais desorganizadas em verdadeiras máquinas de vendas através de processos, gestão, CRM e treinamento prático.
