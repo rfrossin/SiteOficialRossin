@@ -13,7 +13,6 @@ export function ParceirosSection() {
 
       <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 md:gap-12 mb-24">
         {[
-          "https://i.ibb.co/21WN2V8T/Logo-Cliente-Z-Registra.jpg",
           "https://i.ibb.co/rRVywrWR/Logo-Cliente-Percom.png",
           "https://i.ibb.co/MDW0Rnd2/Logo-Cliente-Okubo.png",
           "https://i.ibb.co/XZDWH7dH/Logo-Cliente-MF-Rural.png",
