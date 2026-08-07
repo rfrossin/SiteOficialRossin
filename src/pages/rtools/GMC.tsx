@@ -71,18 +71,20 @@ export default function GMC() {
         </div>
       </Section>
 
-      {/* VIDEO PLACEHOLDER */}
+      {/* VÍDEO DEMONSTRAÇÃO */}
       <Section className="bg-brand-black pb-20 md:pb-32">
         <div className="max-w-6xl mx-auto relative z-10 px-5">
            <FadeIn delay={0.2}>
-              <div className="mt-0 max-w-5xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-4 md:border-8 border-white/10 aspect-video bg-black/50 relative flex items-center justify-center group cursor-pointer">
-                 <div className="absolute inset-0 bg-brand-magenta/10 group-hover:bg-brand-magenta/20 transition-colors" />
-                 <div className="text-center z-10 relative">
-                   <div className="w-20 h-20 md:w-24 md:h-24 bg-brand-magenta rounded-full flex items-center justify-center mx-auto mb-6 shadow-[0_0_40px_rgba(255,2,118,0.4)] group-hover:scale-110 transition-transform duration-500">
-                     <Play className="w-8 h-8 md:w-10 md:h-10 text-white ml-2" />
-                   </div>
-                   <h3 className="text-white text-xl md:text-3xl font-black uppercase tracking-tight">Assista à Demonstração (Em Breve)</h3>
-                 </div>
+              <div className="mt-0 max-w-5xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-4 md:border-8 border-white/10 aspect-video bg-black relative">
+                <iframe 
+                  className="absolute inset-0 w-full h-full"
+                  src="https://www.youtube.com/embed/6QZsB7hQK_8?autoplay=1&controls=0&mute=0&rel=0&modestbranding=1" 
+                  title="YouTube video player" 
+                  frameBorder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  referrerPolicy="strict-origin-when-cross-origin" 
+                  allowFullScreen
+                ></iframe>
               </div>
            </FadeIn>
         </div>
